@@ -1,0 +1,14 @@
+[
+  {
+    "name": "raw",
+    "path": "/Files",
+    "target": {
+      "type": "AdlsGen2",
+      "adlsGen2": {
+        "connectionId": "7b6077a1-d878-4c55-8949-e445f96191cb",
+        "location": "https://celebnexasa.dfs.core.windows.net",
+        "subpath": "/raw"
+      }
+    }
+  }
+]

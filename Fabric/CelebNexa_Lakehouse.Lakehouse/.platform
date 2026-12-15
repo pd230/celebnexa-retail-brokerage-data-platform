@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "CelebNexa_Lakehouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5a67f699-d5d0-8f0b-42c8-0fc22cdb989e"
+  }
+}
